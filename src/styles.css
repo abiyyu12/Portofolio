@@ -1,0 +1,70 @@
+/* Animasi fade-in saat scroll */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-in-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Gradient background untuk header */
+.navbar {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+/* Hover effect untuk card proyek */
+.card:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+/* Custom untuk form */
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.blob-image {
+  width: 700px; /* sesuaikan */
+  z-index: 1;
+  opacity: 0.8; /* biar efek blur terlihat */
+}
+
+.hero-image {
+  width: 400px; /* sesuaikan */
+  z-index: 2;
+  position: relative;
+}
+#about {
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+#about h2 {
+  color: #58a6ff;
+}
+
+.blob-image {
+  filter: brightness(0.8) saturate(1.2);
+  opacity: 0.6;
+}
